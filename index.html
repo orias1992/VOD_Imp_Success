@@ -32,6 +32,10 @@
   .muted{color:#8b8090; font-size:14px;}
   footer{margin-top:44px; text-align:center; color:#6E6478; font-size:13px;}
   code{background:#1c1526; border:1px solid #3A2E44; border-radius:6px; padding:1px 7px; color:#FFB37A;}
+  table.hashes{width:100%; border-collapse:collapse; margin:10px 0 14px; font-size:14px;}
+  table.hashes th{text-align:left; color:#A99FB2; font-weight:600; padding:6px 8px; border-bottom:1px solid #3A2E44;}
+  table.hashes td{padding:8px; vertical-align:top; border-bottom:1px solid #2a2033;}
+  table.hashes td code{display:block; padding:6px 9px; font-size:13px; word-break:break-all;}
 </style></head>
 <body><div class="wrap">
 
@@ -54,6 +58,23 @@
     <p class="muted">VIP logs you in through Twitch's own official page and <b>never asks for your
        Twitch password</b>. If something calling itself VIP ever asks you to type your Twitch
        password into it, that is not this program. Close it.</p>
+  </div>
+
+  <h2>Verify your download <span style="white-space:nowrap">(SHA-256)</span></h2>
+  <div class="card">
+    <p>Every official VIP release gets a fingerprint posted here. If your file's fingerprint
+       matches, it is the exact build Kylealamode released, byte for byte. If it does not
+       match, do not run it: delete it and download again from itch.</p>
+    <table class="hashes">
+      <tr><th>File</th><th>SHA-256</th></tr>
+      <tr><td><b>VIP_v1.0.1.exe</b></td>
+          <td><code>c65a6d149abf2efb455bab20e9f16007125dcdbebac29272cf280c351be0a360</code></td></tr>
+    </table>
+    <p>To check, open Command Prompt in the folder with the file and run:</p>
+    <p><code>certutil -hashfile VIP_v1.0.1.exe SHA256</code></p>
+    <p class="muted">Compare the long string it prints to the one above. Capital or lowercase
+       letters do not matter, every character does. Only trust the fingerprint shown on this page
+       or the official itch page, never one that came bundled with the file.</p>
   </div>
 
   <h2>What it does</h2>
